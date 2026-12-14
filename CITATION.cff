@@ -1,0 +1,21 @@
+
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: genai-assistants
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: William
+    family-names: Ross
+  - given-names: Viresh
+    family-names: Patel
+repository-code: 'https://github.com/C0dingViking/genai-assistants'
+abstract: >-
+  A Repository to Audit Generative AI Browser Assistants.
+  Used for the SOEN 321 project, fall 2026 at Concordia
+  University.
+license: MIT
